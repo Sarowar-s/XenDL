@@ -16,6 +16,12 @@ Official APK releases for the Downloader Android app.
 If your browser blocks the download, visit the **Releases** page:
 [https://github.com/Sarowar-s/XenDL/releases]
 
+-----------------------------------------
+# Screenshots
+<img src="logo.jpeg" width="200px;" alt="Demo 1"/> <br /> <br/>
+<img src="video_fetched.jpeg" width="300px;" alt="Demo 2"/> <br /> <br />
+<img src="download_completed.jpeg" width="300px;" alt="Demo 3"/> <br /> <br />
+<img src="about.jpeg" width="300px;" alt="Demo 4"/> <br /> <br />
 ## License
 This repository contains binary releases only.
 The application is proprietary and all rights are reserved.
