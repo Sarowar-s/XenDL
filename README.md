@@ -18,7 +18,7 @@ If your browser blocks the download, visit the **Releases** page:
 
 -----------------------------------------
 # Screenshots
-<img src="logo.jpeg" width="200px;" alt="Demo 1"/> <br /> <br/>
+<img src="towerDefense.png" width="800px;" alt="Demo 1"/> <br /> <br/>
 &emsp;&emsp;&emsp;<b>Download in progress</b> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <b>Download Completed</b> <br /><br />
 <img src="video_fetched.jpeg" width="300px;" alt="Demo 2"/> &emsp;&emsp;
 <img src="download_completed.jpeg" width="300px;" alt="Demo 3"/> <br /> <br />
